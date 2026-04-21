@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ソース ファイル">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="ヘッダー ファイル">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="リソース ファイル">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="ソース ファイル\TimeManagement">
+      <UniqueIdentifier>{78eb8ca9-5f4a-4fa6-a912-ddc721bcf580}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\TextRenderer">
+      <UniqueIdentifier>{5e220374-b99d-4bd1-bd54-d0b89612c09d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Assets">
+      <UniqueIdentifier>{69809fc9-6eed-47a6-954d-f4e2c4c3af53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\3DRenderer">
+      <UniqueIdentifier>{1a428bc9-0135-4ffe-9416-d42e6b322c6c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\SDL_System">
+      <UniqueIdentifier>{ff77cbf0-8b63-4765-97cc-be22c1a1f274}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameSystem">
+      <UniqueIdentifier>{74a1ba79-ddfb-4a98-9761-3087e5afb975}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameSystem\Transform">
+      <UniqueIdentifier>{19e0ad5e-0bd0-4971-80fa-ef48e98e5290}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GameSystem\GameManagement">
+      <UniqueIdentifier>{ba89e6b3-8a5b-498c-bfe3-2b2fc16c0660}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="TimeManager.cpp">
+      <Filter>ソース ファイル\TimeManagement</Filter>
+    </ClCompile>
+    <ClCompile Include="TextMangement.cpp">
+      <Filter>ソース ファイル\TextRenderer</Filter>
+    </ClCompile>
+    <ClCompile Include="SoftwareRenderer_TestCord.cpp">
+      <Filter>ソース ファイル\3DRenderer</Filter>
+    </ClCompile>
+    <ClCompile Include="SDL_System.cpp">
+      <Filter>ソース ファイル\SDL_System</Filter>
+    </ClCompile>
+    <ClCompile Include="Transform.cpp">
+      <Filter>ソース ファイル\GameSystem\Transform</Filter>
+    </ClCompile>
+    <ClCompile Include="GameManagement.cpp">
+      <Filter>ソース ファイル\GameSystem\GameManagement</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="TextManagement.h">
+      <Filter>ソース ファイル\TextRenderer</Filter>
+    </ClInclude>
+    <ClInclude Include="TextMangement.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="SoftwareRenderer_TestCord.h">
+      <Filter>ソース ファイル\3DRenderer</Filter>
+    </ClInclude>
+    <ClInclude Include="TimeManager.h">
+      <Filter>ソース ファイル\TimeManagement</Filter>
+    </ClInclude>
+    <ClInclude Include="SDLSystem.h">
+      <Filter>ソース ファイル\SDL_System</Filter>
+    </ClInclude>
+    <ClInclude Include="Transform.h">
+      <Filter>ソース ファイル\GameSystem\Transform</Filter>
+    </ClInclude>
+    <ClInclude Include="GameManagement.h">
+      <Filter>ソース ファイル\GameSystem\GameManagement</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
