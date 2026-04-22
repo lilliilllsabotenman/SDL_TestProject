@@ -13,8 +13,8 @@ int main()
 
         sdl.BeginFrame();
 
-        // ゲーム処理（SDL触らない）
-        
+        sdl.ObjectRender();
+
         sdl.EndFrame();
     }
 

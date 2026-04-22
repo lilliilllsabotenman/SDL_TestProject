@@ -51,12 +51,14 @@ void SDLSystem::BeginFrame()
 {
     SDL_SetRenderDrawColor(renderer, 0, 0, 0, 255);
     SDL_RenderClear(renderer);
+}
 
+void SDLSystem::ObjectRender()
+{
     SDL_SetRenderDrawColor(renderer, 255, 0, 0, 255);
 
     SDL_FRect rect{100, 100, 50, 50};
     SDL_RenderFillRect(renderer, &rect);
-
 }
 
 void SDLSystem::EndFrame()

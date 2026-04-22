@@ -14,6 +14,9 @@ public:
     void Shutdown();
 
     void BeginFrame();
+
+    void ObjectRender();
+
     void EndFrame();
 
     bool PollEvents();
