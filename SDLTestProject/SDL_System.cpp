@@ -53,11 +53,17 @@ void SDLSystem::BeginFrame()
     SDL_RenderClear(renderer);
 }
 
-void SDLSystem::ObjectRender()
+void SDLSystem::ObjectRender(const RenderData& render)
 {
     SDL_SetRenderDrawColor(renderer, 255, 0, 0, 255);
 
-    SDL_FRect rect{100, 100, 50, 50};
+    SDL_FRect rect{
+        render.position.x,
+        render.position.y,
+        render.Size.x,
+        render.Size.y
+    };
+
     SDL_RenderFillRect(renderer, &rect);
 }
 

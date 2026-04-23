@@ -1,37 +1,19 @@
 #pragma once
 #include "Transform.h"
+#include "RenderData.h"
+#include "GameObject.h"
 #include <vector>
-
-struct RenderData
-{
-	public :
-		Vector2 position;
-		Vector2 Size;
-		
-		GameObjectData(
-			Vector2 pos,
-			Vector2 size)
-			{
-				position = pos;
-				Size = size;
-			}
-			
-};
+#include <memory>
 
 class GameManagement
 {
     private :
         std::vector<GameObject> gameObject;
+		std::unique_ptr<GameObject> player;
 
-    public : 
+    public :
 
         void Init();
         void Update();
-        void GetObjectParametor();
-};
-
-class GameObject
-{
-    public :
-        Transform transform;    
+        RenderData RenderObject();
 };

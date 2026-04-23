@@ -1,6 +1,8 @@
 #pragma once
 #include <SDL3/SDL.h>
 #include <stdio.h>
+#include "RenderData.h"
+#include "Transform.h"
 
 class SDLSystem
 {
@@ -15,7 +17,7 @@ public:
 
     void BeginFrame();
 
-    void ObjectRender(RenderData render);
+    void ObjectRender(const RenderData& render);
 
     void EndFrame();
 

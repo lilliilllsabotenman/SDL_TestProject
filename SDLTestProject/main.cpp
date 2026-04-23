@@ -1,8 +1,10 @@
 #include "SDLSystem.h"
+#include "GameManagement.h"
 
 int main()
 {
     SDLSystem sdl;
+	GameManagement game;
 
     if (!sdl.Init())
         return -1;
@@ -13,7 +15,9 @@ int main()
 
         sdl.BeginFrame();
 
-        sdl.ObjectRender();
+		game.Update();
+
+        sdl.ObjectRender(game.RenderObject());
 
         sdl.EndFrame();
     }

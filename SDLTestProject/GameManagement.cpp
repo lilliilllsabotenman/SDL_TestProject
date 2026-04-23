@@ -2,23 +2,15 @@
 
 void GameManagement::Init()
 {
-    
+    player = std::make_unique<GameObject>();
 }
 
 void GameManagement::Update()
 {
-    for(auto obj : gameObject)
-    {
-        if(obj == null) continue;
-    }
+	player->Update();
 }
 
-std::vector<RenderData> GameManagement::GetObujectPara
+RenderData GameManagement::RenderObject()
 {
-	std::vector<RenderData> data;
-
-	for(Gameobject obj : gameobject)
-	{
-		
-	}
+    return RenderData(player->transform.position, player->transform.size);
 }

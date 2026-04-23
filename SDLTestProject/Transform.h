@@ -3,31 +3,20 @@
 
 struct Vector2
 {
-    public :
-        float x;
-        float y;
+public:
+    float x;
+    float y;
+
+    Vector2() : x(0), y(0) {} 
 
     Vector2(float x, float y)
-    {
-        this->x = x;
-        this->y = y;
-    }
-
-    Vector2 operator+(const Vector2& other) const
-    {
-        return { x + other.x, y + other.y };
-    }
-
-    Vector2 operator*(float s) const
-    {
-        return { x * s, y * s };
-    }
+        : x(x), y(y) {}
 };
 
-class TransForm 
+class Transform 
 {
     public :
         Vector2 position;
-        Vector2 Size;
+        Vector2 size;
         float Rotation;
 };

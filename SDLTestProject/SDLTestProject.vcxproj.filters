@@ -37,6 +37,9 @@
     <Filter Include="ソース ファイル\GameSystem\GameManagement">
       <UniqueIdentifier>{ba89e6b3-8a5b-498c-bfe3-2b2fc16c0660}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\GameSystem\GameObject">
+      <UniqueIdentifier>{4f178675-a4af-4004-bcdc-85aac568ebe0}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -60,6 +63,9 @@
     <ClCompile Include="GameManagement.cpp">
       <Filter>ソース ファイル\GameSystem\GameManagement</Filter>
     </ClCompile>
+    <ClCompile Include="GameObject.cpp">
+      <Filter>ソース ファイル\GameSystem\GameObject</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="TextManagement.h">
@@ -82,6 +88,12 @@
     </ClInclude>
     <ClInclude Include="GameManagement.h">
       <Filter>ソース ファイル\GameSystem\GameManagement</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderData.h">
+      <Filter>ソース ファイル\SDL_System</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject.h">
+      <Filter>ソース ファイル\GameSystem\GameObject</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
