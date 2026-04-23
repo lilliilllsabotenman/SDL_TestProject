@@ -15,7 +15,7 @@ public:
 
     void BeginFrame();
 
-    void ObjectRender();
+    void ObjectRender(RenderData render);
 
     void EndFrame();
 

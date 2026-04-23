@@ -12,3 +12,13 @@ void GameManagement::Update()
         if(obj == null) continue;
     }
 }
+
+std::vector<RenderData> GameManagement::GetObujectPara
+{
+	std::vector<RenderData> data;
+
+	for(Gameobject obj : gameobject)
+	{
+		
+	}
+}

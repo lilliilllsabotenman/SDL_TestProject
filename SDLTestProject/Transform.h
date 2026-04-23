@@ -28,5 +28,6 @@ class TransForm
 {
     public :
         Vector2 position;
+        Vector2 Size;
         float Rotation;
 };
